@@ -1,14 +1,12 @@
 ![Trestlefield Systems · Cloud and platform engineering · DevSecOps, cloud security and cyber operations](banner.svg)
 
-I’m a **Senior Cloud & Platform Engineer** with 12+ years in IT. I started in technical support and operations, moved through QA and .NET development, and now focus on modernizing cloud platforms and securing how teams deliver software.
+**Trestlefield Systems** develops cloud infrastructure and software for Kubernetes incident response. KubeBlackbox preserves a timeline of deployment changes and failures so engineers can investigate after the affected pods are gone.
 
-I’ve led an observability migration across Kubernetes clusters, automated AWS provisioning with Terraform, and managed identity and access controls in regulated environments. My work in defensive cyber operations shapes how I approach incident response.
-
-KubeBlackbox grew out of a question I care about when investigating failures. How much can you still prove after the affected pods are gone?
+[Company website](https://trestlefield.github.io/) · [Interactive demo](https://trestlefield.github.io/kubeblackbox-demo/) · [Platform architecture](https://github.com/trestlefield/kubeblackbox-platform)
 
 ## KubeBlackbox  /  Platform engineering
 
-**Can an incident recorder watch a Kubernetes rollout without being able to change it?** I tested that boundary by running a probe under the recorder’s service account in a disposable Kind cluster. It could list local pods. Kubernetes denied Secret reads, deployment changes and access to pods in another namespace.
+**Can an incident recorder watch a Kubernetes rollout without being able to change it?** A probe running under the recorder’s service account listed local pods in a disposable Kind cluster. Kubernetes authorization checks confirmed that the same account could not read Secrets, patch deployments or list pods in another namespace.
 
 [**Explore the platform →**](https://github.com/trestlefield/kubeblackbox-platform) · [Terraform for EKS](https://github.com/trestlefield/kubeblackbox-platform/tree/main/infra/aws) · [Helm chart](https://github.com/trestlefield/kubeblackbox-platform/tree/main/charts/kubeblackbox) · [CI results](https://github.com/trestlefield/kubeblackbox-platform/actions/workflows/verify.yml)
 
@@ -22,7 +20,7 @@ The [threat model](https://github.com/trestlefield/kubeblackbox-platform/blob/ma
 
 [![Incident timeline with configuration diff, evidence controls and next diagnostic check](https://raw.githubusercontent.com/trestlefield/kubeblackbox-demo/main/replay.png)](https://trestlefield.github.io/kubeblackbox-demo/)
 
-### Where to start a code review
+### Implementation details
 
 | Engineering question | Implementation |
 | --- | --- |
