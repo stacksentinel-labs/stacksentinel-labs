@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="236" viewBox="0 0 1100 236" role="img" aria-label="Trestlefield Systems. Cloud and platform engineering.">
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="236" viewBox="0 0 1100 236" role="img" aria-label="Trestlefield Systems. Engineering technology that keeps organizations running.">
 <defs><linearGradient id="bg"><stop stop-color="#091423"/><stop offset="1" stop-color="#132a42"/></linearGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="12" cy="12" r="1" fill="#34506b"/></pattern></defs>
 <rect width="1100" height="236" rx="18" fill="url(#bg)"/>
 <rect x="598" width="502" height="236" rx="18" fill="url(#grid)"/>
 <g font-family="Arial,Helvetica,sans-serif">
-<text x="46" y="60" font-family="monospace" font-size="16" letter-spacing="3" fill="#65efd0">CLOUD &amp; PLATFORM ENGINEERING</text>
+<text x="46" y="60" font-family="monospace" font-size="16" letter-spacing="3" fill="#65efd0">IT OPERATIONS &amp; SUPPORT</text>
 <text x="42" y="130" font-size="56" font-weight="700" letter-spacing="-2" fill="#f2f7fc">Trestlefield Systems</text>
-<text x="46" y="182" font-size="21" fill="#c0d3e8">DevSecOps  ·  Cloud security  ·  Cyber operations</text>
+<text x="46" y="182" font-size="21" fill="#c0d3e8">Engineering technology that keeps organizations running.</text>
 <g transform="translate(772 23) scale(1.9)"><path fill="#edf5ff" d="M7 16H93V26H7Z M16 32H84V40H55V84H45V40H16Z"/><path fill="#64d8db" d="M26 46H38L23 84H10Z M62 46H74L90 84H77Z"/></g></g></svg>

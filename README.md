@@ -1,8 +1,15 @@
-![Trestlefield Systems · Cloud and platform engineering](banner.svg)
+![Trestlefield Systems · IT operations and support](banner.svg)
 
-**Trestlefield Systems** develops cloud infrastructure and software for Kubernetes incident response.
+**Trestlefield Systems** is the software company behind KubeBlackbox and the planned AI Help Desk. Its products focus on IT operations, incident investigation and everyday technical support.
 
-[Company website](https://trestlefield.github.io/) · [Interactive demo](https://trestlefield.github.io/kubeblackbox-demo/) · [Engineering notes](https://trestlefield.github.io/engineering.html)
+[Company website](https://trestlefield.github.io/) · [Engineering notes](https://trestlefield.github.io/engineering.html) · [LinkedIn](https://www.linkedin.com/company/trestlefield-systems/)
+
+## Products
+
+| Product | Who it’s for | Status |
+| --- | --- | --- |
+| [KubeBlackbox](https://trestlefield.github.io/#project) | Platform teams investigating Kubernetes failures | [Try the interactive demo](https://trestlefield.github.io/kubeblackbox-demo/) |
+| [AI Help Desk](https://trestlefield.github.io/#ai-help-desk) | Small businesses and nonprofits without a dedicated help desk | Planned |
 
 ## KubeBlackbox
 
@@ -16,7 +23,11 @@ KubeBlackbox preserves a timeline of deployment changes and failures so engineer
 
 The replay lets visitors explore three synthetic incidents and remove evidence sources to compare prerecorded outcomes. No account or cluster is required.
 
-## Engineering studies
+## AI Help Desk · Planned
+
+The proposed assistant would guide staff through printer, Wi-Fi, internet, email and Microsoft 365 problems in plain language. [Explore an example conversation](https://trestlefield.github.io/#ai-help-desk).
+
+## KubeBlackbox engineering studies
 
 | Question | Evidence |
 | --- | --- |
