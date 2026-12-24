@@ -1,6 +1,10 @@
-![Stack Sentinel Labs · DevSecOps and platform engineering · .NET, Kubernetes, AWS, Terraform](banner.svg)
+![Stack Sentinel Labs · Cloud and platform engineering · DevSecOps, cloud security and cyber operations](banner.svg)
 
-I build tools for engineers on call. My background is in .NET development and DevSecOps, and I’m interested in what a team can still learn about a failure after the affected pods are gone.
+I’m a **Senior Cloud & Platform Engineer** with 12+ years in IT. I started in technical support and operations, moved through QA and .NET development, and now focus on modernizing cloud platforms and securing how teams deliver software.
+
+I’ve led an observability migration across Kubernetes clusters, automated AWS provisioning with Terraform, and managed identity and access controls in regulated environments. My work in defensive cyber operations shapes how I approach incident response.
+
+KubeBlackbox grew out of a question I care about when investigating failures. How much can you still prove after the affected pods are gone?
 
 ## KubeBlackbox  /  Kubernetes incident investigation
 
