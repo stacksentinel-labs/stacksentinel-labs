@@ -1,6 +1,6 @@
 ![Trestlefield Systems · IT operations and support](banner.svg)
 
-**Trestlefield Systems** is the software company behind KubeBlackbox and the planned AI Help Desk. Its products focus on IT operations, incident investigation and everyday technical support.
+**Trestlefield Systems** builds KubeBlackbox for Kubernetes incident investigation and is planning **Tadge**, an AI help desk assistant for small businesses and nonprofits.
 
 [Company website](https://trestlefield.github.io/) · [Engineering notes](https://trestlefield.github.io/engineering.html) · [LinkedIn](https://www.linkedin.com/company/trestlefield-systems/)
 
@@ -9,7 +9,7 @@
 | Product | Who it’s for | Status |
 | --- | --- | --- |
 | [KubeBlackbox](https://trestlefield.github.io/#project) | Platform teams investigating Kubernetes failures | [Try the interactive demo](https://trestlefield.github.io/kubeblackbox-demo/) |
-| [AI Help Desk](https://trestlefield.github.io/#ai-help-desk) | Small businesses and nonprofits without a dedicated help desk | Planned |
+| [Tadge](https://trestlefield.github.io/#tadge) | Small businesses and nonprofits without a dedicated help desk | Planned |
 
 ## KubeBlackbox
 
@@ -23,9 +23,9 @@ KubeBlackbox preserves a timeline of deployment changes and failures so engineer
 
 The replay lets visitors explore three synthetic incidents and remove evidence sources to compare prerecorded outcomes. No account or cluster is required.
 
-## AI Help Desk · Planned
+## Tadge · Planned
 
-The proposed assistant would guide staff through printer, Wi-Fi, internet, email and Microsoft 365 problems in plain language. [Explore an example conversation](https://trestlefield.github.io/#ai-help-desk).
+Tadge would help staff troubleshoot printers, Wi-Fi, email and Microsoft 365 apps in plain language, one step at a time. [Explore an example conversation](https://trestlefield.github.io/#tadge).
 
 ## KubeBlackbox engineering studies
 
